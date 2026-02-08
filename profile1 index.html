@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Angireddy Vasantha Portfolio</title>
+
+<!-- ICONS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- PARTICLES -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<!-- SCROLL ANIMATION -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:Poppins,sans-serif;
+background:white;
+color:black;
+overflow-x:hidden;
+}
+
+/* PARTICLES */
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* HEADER */
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:10px;
+background:pink;
+backdrop-filter:blur(10px);
+text-align:right;
+z-index:1000;
+}
+
+.menu-btn{
+background:white;
+color:black;
+padding:8px 15px;
+border:none;
+border-radius:5px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.dropdown{
+display:none;
+position:absolute;
+right:10px;
+top:50px;
+background:#0f0f1a;
+border:1px solid #ff4d8d;
+border-radius:5px;
+}
+
+.dropdown a{
+display:block;
+padding:10px;
+color:white;
+text-decoration:none;
+}
+
+.dropdown a:hover{
+background:#ff4d8d;
+color:white;
+}
+
+/* HERO */
+.hero{
+text-align:center;
+padding-top:130px;
+}
+
+/* PROFILE PHOTO */
+.profile-pic{
+width:160px;
+height:160px;
+border-radius:50%;
+border:4px solid #ff4d8d;
+box-shadow:0 0 20px #ff4d8d, 0 0 40px #ff4d8d;
+object-fit:cover;
+margin-bottom:15px;
+transition:0.4s;
+}
+
+.profile-pic:hover{
+box-shadow:0 0 30px black, 0 0 60px #ff4d8d;
+transform:scale(1.05);
+}
+
+/* NAME */
+.name{
+font-size:50px;
+font-weight:bold;
+color:#ff4d8d;
+}
+
+.cursor{
+display:inline-block;
+width:3px;
+height:40px;
+background:white;
+animation:blink 1s infinite;
+}
+@keyframes blink{50%{opacity:0;}}
+
+/* SECTION */
+section{
+padding:60px 10%;
+}
+
+/* CARD */
+.card{
+background:pink;
+padding:20px;
+margin:15px 0;
+border-radius:15px;
+box-shadow:0 0 15px yellow;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.03);
+box-shadow:0 0 30px #ff4d8d;
+}
+
+/* SKILLS */
+.skill{
+display:inline-block;
+padding:10px 15px;
+margin:5px;
+background:pink;
+color:black;
+border-radius:20px;
+font-weight:bold;
+}
+
+/* SOCIAL ICONS */
+#social-media{
+text-align:center;
+margin-top:60px;
+}
+
+.social-icons{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.social-icons a{
+text-decoration:none;
+color:black;
+font-size:18px;
+transition:0.3s;
+}
+
+.social-icons i{
+font-size:45px;
+display:block;
+margin-bottom:8px;
+}
+
+.social-icons a:hover{
+color:#ff4d8d;
+transform:scale(1.2);
+}
+
+/* CONTACT FORM */
+input, textarea{
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+background:#1a1a2e;
+color:white;
+outline:none;
+font-size:16px;
+}
+
+input::placeholder, textarea::placeholder{
+color:#aaa;
+}
+
+button{
+background:#ff4d8d;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:white;
+color:#ff4d8d;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:30px;
+background:pink;
+border-top:1px solid #ff4d8d;
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<!-- HEADER MENU -->
+<header>
+<h2 align=left>Angireddy Vasantha Portfolio</h2>
+<button class="menu-btn" onclick="toggleMenu()"> ☰  </button>
+<div class="dropdown" id="menu">
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#certificates">Certificates</a>
+<a href="#contact">Social media</a>
+<a href="#contact">Contact</a>
+</div>
+</header>
+
+<!-- HERO -->
+<div class="hero" data-aos="zoom-in">
+
+<!-- CHANGE YOUR IMAGE PATH --></br></br>
+<img src="C:\Users\nandi\Downloads\WhatsApp Image 2025-02-25 at 5.21.02 PM.jpeg" class="profile-pic">
+
+<h1 class="name" id="typing"></h1><span class="cursor"></span>
+<p>MCA Graduate | Machine Learning | Web Developer | Data Analyst</p>
+
+</div>
+
+<!-- ABOUT -->
+<section id="about" data-aos="fade-up">
+<h2>About Me</h2>
+<div class="card">
+<p>I am Angireddy Vasantha, an MCA graduate passionate about Machine Learning, Web Development and Data Analysis.</p></br></br>
+</div>
+</section>
+<!-- SKILLS -->
+<section id="skills" data-aos="fade-right">
+<h2>Technical Skills</h2>
+<div class="card">
+<span class="skill">Python</span>
+<span class="skill">Machine Learning</span>
+<span class="skill">Data Analysis</span>
+<span class="skill">HTML</span>
+<span class="skill">CSS</span>
+<span class="skill">SQL</span>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" data-aos="fade-left">
+<h2>Projects</h2>
+
+<div class="card">
+<h3>Customer Churn Prediction</h3>
+<p>Built ML models like Random Forest, SVM, and XGBoost to predict customer churn.</p>
+</div>
+
+<div class="card">
+<h3>Loan Approval Prediction</h3>
+<p>Loan Approval Prediction using machine learning involves training a model on historical data to predict the likelihood of a loan being approved or rejected based on an applicant’s creditworthiness and others factors.</p>
+</div>
+
+<div class="card">
+<h3>Early Flood Alert Mechanism Using Arduino</h3>
+<p>Water level monitoring system using Arduino and sensors.</p>
+</div>
+
+</section>
+
+<!-- EDUCATION -->
+<section id="education" data-aos="fade-up">
+<h2>Education</h2>
+<div class="card">
+<p>🎓 MCA – Adikavi Nannaya University (2025) – 8.7 CGPA</p>
+<hr>
+<p>🎓 BSc Electronics – Adikavi Nannaya University (2023) – 8.3 CGPA</p>
+<hr>
+<p>📘 Intermediate MPC (2020) – 8.5 CGPA</p>
+<hr>
+<p>📗 SSC (2018) – 7.7 CGPA</p>
+</div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates" data-aos="fade-up">
+<h2>Certificates</h2>
+<div class="card">
+<ul>
+<li>Artificial Intelligence and Machine Learning (26th Dec to 30th Dec 2023) Organized by GNITS and Excel R Edtech.</li>
+<li>Python Programming and SQL (27th Nov to 15th Dec 2023) Organized by Excel R.</li>
+<li>HTML, CSS, and JavaScript (Aug,25,2025) Organized by Udemy.</li>
+<li>Data Analyst internship of Unstop Tech Fair 2025 organised by Geeks Kepler.</li>
+</ul>
+</div>
+</section>
+
+<!-- SOCIAL MEDIA -->
+<section id="social-media" data-aos="fade-up">
+<h2>Social Media</h2>
+
+<div class="social-icons">
+
+<a href="https://www.linkedin.com/in/angireddy-vasantha" target="_blank">
+<i class="fab fa-linkedin"></i>
+<p>LinkedIn</p>
+</a>
+
+<a href="mailto:angireddyvasantha@gmail.com">
+<i class="fas fa-envelope"></i>
+<p>Gmail</p>
+</a>
+
+<a href="tel:+917671036853">
+<i class="fas fa-phone"></i>
+<p>Call Me</p>
+</a>
+
+</div>
+</section>
+
+<!-- CONTACT FORM -->
+<section id="contact" data-aos="fade-up">
+<h2>Contact Me</h2>
+
+<div class="card">
+<form action="https://formspree.io/f/your_form_id" method="POST">
+
+<input type="text" name="name" placeholder="Your Name" required><br><br>
+
+<input type="email" name="email" placeholder="Your Email" required><br><br>
+
+<textarea name="message" rows="5" placeholder="Your Message" required></textarea><br><br>
+
+<button type="submit">Send Message</button>
+
+</form>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Angireddy Vasantha</p>
+</footer>
+
+<!-- MENU SCRIPT -->
+<script>
+function toggleMenu(){
+document.getElementById("menu").style.display =
+document.getElementById("menu").style.display=="block" ? "none" : "block";
+}
+</script>
+
+<!-- TYPING NAME -->
+<script>
+const text="Hi, I am Angireddy Vasantha";
+let i=0;
+function type(){
+if(i<text.length){
+document.getElementById("typing").innerHTML += text.charAt(i);
+i++;
+setTimeout(type,100);
+}
+}
+type();
+</script>
+
+<!-- PARTICLES -->
+<script>
+particlesJS("particles-js",{
+"particles":{
+"number":{"value":80},
+"color":{"value":"#ff4d8d"},
+"shape":{"type":"circle"},
+"opacity":{"value":0.5},
+"size":{"value":3},
+"move":{"enable":true,"speed":2}
+}
+});
+</script>
+
+<!-- SCROLL ANIMATION -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init({duration:1200,once:true});
+</script>
+
+</body>
+</html>
